@@ -16,9 +16,12 @@ Project is using uv as package manager.
 
 Install on your machine to launch the project.
 
+### Tools
+- docker
+- python==3.14
+- postgresql-client
+  
 ### Dependencies
-- Python 3.14
-- postgresql
 - numpy
 - pandas
 - matplotlib
@@ -26,7 +29,6 @@ Install on your machine to launch the project.
 - pytest
   
 ### Tests
-Using pytest as test suite
 
 
 ## Resources
