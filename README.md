@@ -12,10 +12,22 @@ Introduction to the domain of Data Science
 - Day 04 - Data Science, the future
 
 ## Usage
+Project is using uv as package manager.
+
+Install on your machine to launch the project.
+
 ### Dependencies
-
+- Python 3.14
+- postgresql
+- numpy
+- pandas
+- matplotlib
+- jupyter notebooks
+- pytest
+  
 ### Tests
-
+Using pytest as test suite
 
 
 ## Resources
+[**uv docs**](https://docs.astral.sh/uv/getting-started/)
